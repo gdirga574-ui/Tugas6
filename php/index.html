@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SIKA - Data Mahasiswa</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <h1>SIKA - Data Mahasiswa</h1>
+
+  <form id="formMahasiswa">
+    <label>NIM</label><br>
+    <input id="nim" type="text" placeholder="Contoh: 1234567890"><br>
+    <span id="errorNim" style="color:red"></span><br><br>
+
+    <label>Nama</label><br>
+    <input id="nama" type="text" placeholder="Nama lengkap"><br>
+    <span id="errorNama" style="color:red"></span><br><br>
+
+    <label>Email</label><br>
+    <input id="email" type="text" placeholder="nama@email.com"><br>
+    <span id="errorEmail" style="color:red"></span><br><br>
+
+    <label>Prodi</label><br>
+    <select id="prodi">
+      <option value="">Pilih Prodi</option>
+      <option value="TI">Teknik Informatika</option>
+      <option value="SI">Sistem Informasi</option>
+    </select><br>
+    <span id="errorProdi" style="color:red"></span><br><br>
+
+    <button type="submit">Simpan</button>
+  </form>
+
+  <hr>
+
+  <h2>Cari Mahasiswa</h2>
+  <input id="cariMahasiswa" type="text" placeholder="Cari nama / NIM...">
+
+  <table id="tabelMahasiswa" border="1" style="margin-top:10px">
+    <tr><td>Andi</td><td>1234567890</td></tr>
+    <tr><td>Budi</td><td>1234567891</td></tr>
+    <tr><td>Citra</td><td>1234567892</td></tr>
+  </table>
+
+  <p id="hasil"></p>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
